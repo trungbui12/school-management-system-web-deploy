@@ -17,7 +17,7 @@
   "dependencies": {
     "@fontsource/be-vietnam-pro": "^5.2.8",
     "@vitejs/plugin-react": "^5.0.0",
-    "firebase": "^12.16.0",
+    "firebase": "^12.17.1",
     "lucide-react": "^0.468.0",
     "qrcode.react": "^4.2.0",
     "react": "^18.3.1",
